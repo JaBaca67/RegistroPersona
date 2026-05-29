@@ -49,10 +49,28 @@ class Program()
         Agregar(Nombres, Apellidos, Edad, Sexo, pos);
     }
 
+    public static void Menu()
+    {
+        int op = 0, pos = 0;
+
+        do
+        {
+            Console.Clear();
+            Console.WriteLine("1. Agregar Persona");
+            Console.WriteLine("2. Mostrar");
+            Console.WriteLine("3. Eliminar");
+            Console.WriteLine("4. Salir");
+            Console.WriteLine("Elige una opcion: ");
+            op = int.Parse(Console.ReadLine()!);
+
+        } while (op != 4);
+    }
+    
+
     public static void Main()
     {
 
-
+        Menu();
     }
 }
 
